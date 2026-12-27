@@ -31,7 +31,7 @@ Solo: libft, ft_printf, get_next_line, push_swap, Pipex, Philosophers, fract-ol,
 | Comfortable | C++98, HTTP and sockets, 3D graphics, Python, Git |
 | Learning | SQL, PHP, TypeScript, Docker, Linux kernel, LLMs and applied ML |
 
-I track what I learn in a live skill map (in French): [Solo Leveling](https://louis-cagnion.github.io/Solo_leveling/).
+I track what I learn in a live skill map : [Solo Leveling](https://louis-cagnion.github.io/Solo_leveling/?lang=en).
 
 ### 💬 Ask me about, and let's collaborate
 
